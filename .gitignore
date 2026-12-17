@@ -1,0 +1,12 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+dataset/
+datasets/
+*.zip
+*.mp4
+.DS_Store
